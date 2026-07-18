@@ -1,0 +1,8 @@
+streamlit
+pdfplumber
+pymuPDF
+easyocr
+numpy
+pillow
+icalendar
+streamlit-cropper
